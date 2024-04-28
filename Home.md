@@ -1,13 +1,10 @@
 Welcome to the DBMaster wiki!
 
-To add your custom dataset, it takes 2 (or 3) steps.
+To add your custom dataset, it takes 1 (or 2) steps.
 
 Step 1:
-[Onboard a data vendor](https://github.com/xyshell/dbmaster/wiki/Onboard-a-data-vendor)
+[Onboard a data vendor and catalog](https://github.com/xyshell/dbmaster/wiki/Onboard-a-data-vendor-and-catalog)
 
-Step 2:
-[Add a catalog](https://github.com/xyshell/dbmaster/wiki/Add-a-catalog) (i.e. categorize it and map it in as raw vendor data)
-
-Step 3: (Optional, up to your case)
+Step 2: (Optional, up to your case)
 [Add a derived dataset](https://github.com/xyshell/dbmaster/wiki/Add-a-derived-dataset) (i.e. compute any derived dataset using the raw vendor data)
 
