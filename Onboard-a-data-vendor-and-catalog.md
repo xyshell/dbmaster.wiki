@@ -84,8 +84,78 @@ Explanation:
 - `def get` is a getter function to get data from, for convenience. Check for example [test_kline.py](https://github.com/xyshell/dbmaster/blob/main/tests/test_kline.py). You can leave it empty if you don't need to get data in python.
 - `def set` is important to make it right. It receives a `pd.DataFrame` from `vendor.get_catalog()` function, and tells DBMaster how to write it into the database.
 
+# 3. What's next?
 
+Now you can download and save data to your database, using the DBMaster command-line interface:
 
+- To get help:
+```bash
+(py3.12) PS C:\code\dbmaster> python -m dbmaster -h
+INFO: Showing help with the command '__main__.py -- --help'.
+
+NAME
+    __main__.py - DBMaster command line interface.
+
+SYNOPSIS
+    __main__.py GROUP | COMMAND
+
+DESCRIPTION
+    Environment Variables:
+        - DBMASTER_CONFIG_PATH: Path to config file
+        - DBMASTER_MAX_WORKERS: Max number of workers, default is number of cpu cores
+            set lower if you experience too frequent bans from vendor API or database locking.
+
+GROUPS
+    GROUP is one of the following:
+
+     compute
+       Compute derived data from catalog.
+
+     update
+       Update data catalog from vendor.
+
+COMMANDS
+    COMMAND is one of the following:
+
+     list
+       List all available catalogs and vendors.
+```
+
+- To list all available catalogs and vendors:
+```bash
+(py3.12) PS C:\code\dbmaster> python -m dbmaster list
+Available catalog datasets:
+{
+    "kline": [
+        "binance"
+    ]
+}
+Available derived datasets:
+{
+    "pmom": [
+        "binance"
+    ]
+}
+```
+
+- run `update` command to download and save vendor data
+```bash
+(py3.12) PS C:\code\dbmaster> python -m dbmaster update kline --vendor=binance --freq=1d --datefrom=2024-04-01 --symbol="['BTCUSDT', 'ETHUSDT', 'BNBUSDT', 'SOLUSDT', 'XRPUSDT', 'DOGEUSDT', 'ADAUSDT', 'SHIBUSDT', 'AVAXUSDT', 'DOTUSDT']"
+2024-04-28 18:14:09 [INFO] dbmaster.command <command.py:37>: Updating Kline for symbol=['BTCUSDT', 'ETHUSDT', 'BNBUSDT', 'SOLUSDT', 'XRPUSDT', 'DOGEUSDT', 'ADAUSDT', 'SHIBUSDT', 'AVAXUSDT', 'DOTUSDT'], from vendor='binance', with: freq='1d', datefrom=Timestamp('2024-04-01 00:00:00'), dateto=None, kwargs={}
+2024-04-28 18:14:11 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+2024-04-28 18:14:11 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+2024-04-28 18:14:11 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+2024-04-28 18:14:11 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+2024-04-28 18:14:11 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+2024-04-28 18:14:11 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+2024-04-28 18:14:11 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+2024-04-28 18:14:11 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+2024-04-28 18:14:11 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+2024-04-28 18:14:12 [INFO] dbmaster.catalog.kline <kline.py:109>: Inserted 0 rows to kline_binance_1d.
+Done. Returned: [None, None, None, None, None, None, None, None, None, None]
+```
+
+Since I've already updated for today, DBMaster inserts zero rows into my database. If you haven't, you should see new rows being added into some tables defined in the catalog class, and to the database defined in the `config.toml`
 
 
  
