@@ -2,9 +2,7 @@
 
 How To:
 
-- Onboard a data vendor
-
-- Add a catalog dataset
-
-- Add a derived dataset
+## 1. [Onboard a data vendor](https://github.com/xyshell/dbmaster/wiki/Onboard-a-data-vendor)
+## 2. Add a catalog dataset
+## 3. Add a derived dataset
 
