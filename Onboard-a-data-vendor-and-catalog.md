@@ -26,7 +26,7 @@ A few things to explain:
 - it has to be named like `get_<catalog>`. In this case, `kline` is the catalog name.
 - the purpose of `KlineVendorBase` (or the generic one `VendorBase` if you haven't mapped into any catalog yet) is an abstract base class. which enforces some method to be provided in the subclass, and registers it so that DBMaster knows: Oh, there's a vendor called `Binance` which provides a catalog called `kline`.
 
-# Add or extend a catalog
+# 2. Add or extend a catalog
 
 Say we've already had `kline` catalog and `Binance` vendor, and you want to onboard a new vendor e.g. yahoo finance. You need to extend the existed `kline` by adding yahoo finance implementation at [kline.py](https://github.com/xyshell/dbmaster/blob/main/dbmaster/catalog/kline.py). In this case, check how `KlineBinance` is implemented in the file.
 
