@@ -6,7 +6,7 @@ Step 1:
 [Onboard a data vendor](https://github.com/xyshell/dbmaster/wiki/Onboard-a-data-vendor)
 
 Step 2:
-[Add a catalog dataset](https://github.com/xyshell/dbmaster/wiki/Add-a-catalog-dataset) (i.e. categorize it and map it in as raw vendor data)
+[Add a catalog](https://github.com/xyshell/dbmaster/wiki/Add-a-catalog) (i.e. categorize it and map it in as raw vendor data)
 
 Step 3: (Optional, up to your case)
 [Add a derived dataset](https://github.com/xyshell/dbmaster/wiki/Add-a-derived-dataset) (i.e. compute any derived dataset using the raw vendor data)
