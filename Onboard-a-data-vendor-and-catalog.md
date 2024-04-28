@@ -1,4 +1,4 @@
-To onboard a data vendor, so that DBMaster knows how to get access to the data it provides. 
+In this tutorial, you will learn how to onboard a data vendor and catalog in DBMaster. Once it's properly added, DBMaster can download and save data. 
 
 # 1. Create a vendor class under `dbmaster/vendor`
 
