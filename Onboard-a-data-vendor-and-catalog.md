@@ -84,7 +84,7 @@ Explanation:
 - `def get` is a getter function to get data from, for convenience. Check for example [test_kline.py](https://github.com/xyshell/dbmaster/blob/main/tests/test_kline.py). You can leave it empty if you don't need to get data in python.
 - `def set` is important to make it right. It receives a `pd.DataFrame` from `vendor.get_catalog()` function, and tells DBMaster how to write it into the database.
 
-# 3. What's next?
+# 3. Run **update** command to download and save vendor data 
 
 Now you can download and save data to your database, using the DBMaster command-line interface:
 
@@ -157,5 +157,10 @@ Done. Returned: [None, None, None, None, None, None, None, None, None, None]
 
 Since I've already updated for today, DBMaster inserts zero rows into my database. If you haven't, you should see new rows being added into some tables defined in the catalog class, and to the database defined in the `config.toml`
 
+# 4. What's next?
 
- 
+If you can get to this point, you've already got 99% sense of what DBMaster does. Theoretically, you can embed all of your custom ETL or business logic into the `vendor.get_catalog` function. But I don't recommend it!
+
+The `vendor.get_catalog` function should just get **RAW** vendor data and save it into the database, with minimal logic like cleaning up NaNs, renaming columns (whatever logic to avoid bad or poorly formatted data being saved into the database)
+
+Once you have raw vendor data, then you might want to further transform the raw dataset into something more useful to suit your needs. That's where [Derived Dataset](https://github.com/xyshell/dbmaster/wiki/Compute-derived-datasets) comes into play.
