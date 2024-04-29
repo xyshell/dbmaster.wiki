@@ -17,11 +17,18 @@ Currently, I don't accept PR unless it's discussed and agreed upon in [Issues](h
 This is a new project and a beta release. (API design might change between versions)
 
 This project is for building a data management framework for **Personal** use. Personal probably means:
+
 - local file-based, i.e. not intended to be running on some server on the cloud
-- no advanced enterprise-level features like backup, disaster recovery, time travel etc.
+- no advanced enterprise-level features like backup, disaster recovery, time travel, etc.
+
+Topics that are possibly out of the scope of this project also includes:
+
+- Periodical (or event-driven) scheduler which triggers job running.
+- Large amounts of data and concurrency needs.
 
 However, anything related to database maintenance and management is considered in the scope of this project, including but not limited to:
 
 - more vendor and catalog types to illustrate the usage or "good to have in general".
-- visualization tool which e.g. detects anomalies
-- tool to quality-check the dataset
+- visualization tool or command-line tool that displays useful stats about the database(s) under DBMaster's management. e.g. database location, table size, ...
+- quality-check tool that enhances data quality
+...
