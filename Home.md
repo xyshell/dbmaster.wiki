@@ -9,3 +9,5 @@ Welcome to the DBMaster wiki!
 [Compute derived dataset](https://github.com/xyshell/dbmaster/wiki/Compute-derived-dataset) (i.e. compute any derived dataset using the raw vendor data)
 
 # To ask questions or comment, use [Issues](https://github.com/xyshell/dbmaster/issues).
+
+Currently, I don't accept PR unless it's discussed and agreed upon in [Issues](https://github.com/xyshell/dbmaster/issues), but your feedback and comments are much appreciated!
