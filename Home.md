@@ -21,7 +21,7 @@ This project is for building a data management framework for **Personal** use. "
 - local file-based, i.e. not intended to be running on some server on the cloud
 - no advanced enterprise-level features like backup, disaster recovery, time travel, etc.
 
-Topics that are possibly out of the scope of this project also includes:
+Topics that are possibly out of the scope of this project also include:
 
 - Periodical (or event-driven) scheduler which triggers job running.
 - Large amounts of data and concurrency needs.
