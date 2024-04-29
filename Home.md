@@ -16,7 +16,7 @@ Currently, I don't accept PR unless it's discussed and agreed upon in [Issues](h
 
 This is a new project and a beta release. (API design might change between versions)
 
-This project is for building a data management framework for **Personal** use. Personal probably means:
+This project is for building a data management framework for **Personal** use. "Personal" probably means:
 
 - local file-based, i.e. not intended to be running on some server on the cloud
 - no advanced enterprise-level features like backup, disaster recovery, time travel, etc.
