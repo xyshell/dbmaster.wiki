@@ -38,7 +38,7 @@ Explanation:
 2024-04-28 18:56:06 [INFO] dbmaster.derived.pmom <pmom.py:169>: Inserted 0 rows to pmom_binance. Timestamp=2024-04-25 21:10:00
 2024-04-28 18:56:06 [INFO] dbmaster.derived.pmom <pmom.py:169>: Inserted 0 rows to pmom_binance. Timestamp=2024-04-25 21:35:00
 ...
-
+Done. Returned: [None, None, None, None, ...]
 ```
 
 Since I've computed pmom today, DBMaster inserts zero rows (because primary keys are defined, it prohibits duplication). You will see some rows being saved into the database defined in `config.toml`
